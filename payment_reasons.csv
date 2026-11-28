@@ -1,0 +1,10 @@
+﻿reason,count,share_percent
+insufficient_funds,5681,82.9
+permission_revoked,633,9.2
+general_decline,286,4.2
+payment_method_restricted,100,1.5
+payment_method_limit_exceeded,71,1.0
+call_issuer,60,0.9
+issuer_unavailable,9,0.1
+invalid_card_number,8,0.1
+fraud_suspected,3,0.0
